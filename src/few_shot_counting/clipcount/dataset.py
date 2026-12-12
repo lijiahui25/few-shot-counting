@@ -12,7 +12,7 @@ from torch.utils.data import Dataset
 from torchvision import transforms as T
 from torchvision.transforms import functional as TF
 
-from object_counting.countr.dataset import DENSITY_SCALE, blend_tiles, dot_map
+from few_shot_counting.countr.dataset import DENSITY_SCALE, blend_tiles, dot_map
 
 appearance = T.Compose([T.ColorJitter(0.3, 0.15, 0.2, 0.2), T.GaussianBlur((7, 9))])
 

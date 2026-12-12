@@ -1,4 +1,4 @@
-from object_counting.famnet.evaluate import main
+from few_shot_counting.famnet.evaluate import main
 
 
 if __name__ == "__main__":

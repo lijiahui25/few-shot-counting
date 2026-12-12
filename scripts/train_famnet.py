@@ -1,4 +1,4 @@
-from object_counting.famnet.train import main
+from few_shot_counting.famnet.train import main
 
 
 if __name__ == "__main__":
