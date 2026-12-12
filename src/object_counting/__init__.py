@@ -1,2 +1,2 @@
 def main() -> None:
-    print("Hello from object-counting!")
+    print("Few Shot Counting")

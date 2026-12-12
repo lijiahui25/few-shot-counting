@@ -1,5 +1,5 @@
 [project]
-name = "object-counting"
+name = "few-shot-counting"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -10,11 +10,14 @@ requires-python = ">=3.11"
 dependencies = ["torch>=2.5", "torchvision>=0.20", "numpy", "pillow", "opencv-python-headless", "tqdm"]
 
 [project.scripts]
-object-counting = "object_counting:main"
+few-shot-counting = "object_counting:main"
 
 [build-system]
 requires = ["uv_build>=0.13.5,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "object_counting"
 
 [[tool.uv.index]]
 url = "https://mirrors.cernet.edu.cn/pypi/web/simple"
